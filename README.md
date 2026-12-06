@@ -1,5 +1,7 @@
 # CSV-Viewer
 
+> **Live Demo:** https://zaryabchahil123.github.io/CSV-Viewer/
+
 A lightweight, real-time browser-based CSV data visualizer built with vanilla JavaScript, CSS, and [PapaParse](https://www.papaparse.com/).
 
 ## Features
@@ -13,25 +15,23 @@ A lightweight, real-time browser-based CSV data visualizer built with vanilla Ja
 
 ```text
 CSV-Viewer/
-├── index.html   # App layout and PapaParse CDN import
-├── script.js    # File System Access API polling & table rendering
-├── style.css    # Glassmorphic styling and responsive table layout
-├── LICENSE      # MIT License
+├── .github/workflows/validate.yml  # Static syntax & structure CI check
+├── index.html                      # App layout and PapaParse CDN import
+├── script.js                       # File System Access API polling & table rendering
+├── style.css                       # Glassmorphic styling and responsive table layout
+├── LICENSE                         # MIT License
 └── README.md
 ```
 
 ## Usage
 
-1. Clone the repository:
+1. Open the **[Live Demo](https://zaryabchahil123.github.io/CSV-Viewer/)** or run locally:
    ```bash
    git clone https://github.com/zaryabchahil123/CSV-Viewer.git
    cd CSV-Viewer
-   ```
-2. Serve the folder over `localhost` or HTTPS (required by the File System Access API), e.g.:
-   ```bash
    npx serve .
    ```
-3. Click **Select CSV for Real-Time View**, choose any `.csv` file, and watch updates appear live as the file changes on disk.
+2. Click **Select CSV for Real-Time View**, choose any `.csv` file, and watch updates appear live as the file changes on disk.
 
 > **Browser Support:** Requires a Chromium-based browser (Chrome, Edge, Brave) that supports `window.showOpenFilePicker`.
 
